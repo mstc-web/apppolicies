@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — DOT DRIFT | MS Tech Campus</title>
-  <meta name="description" content="Privacy Policy for DOT DRIFT (com.mahasagar.games.dot_drift), an offline Android arcade game by MS Tech Campus.">
-  <link rel="canonical" href="https://yourdomain.com/dot-drift/privacy-policy.html">
+  <meta name="description" content="Privacy Policy for DOT DRIFT (com.mahasagar.games.dot_drift), an Android arcade game by MS Tech Campus.">
+  <link rel="canonical" href="https://mstc-web.github.io/apppolicies/dot-drift/privacy-policy.html">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Privacy Policy — DOT DRIFT | MS Tech Campus">
-  <meta property="og:description" content="DOT DRIFT is a 100% offline single-player Android arcade game by MS Tech Campus. Zero network requests, no ads, and no personal data collection.">
-  <meta property="og:url" content="https://yourdomain.com/dot-drift/privacy-policy.html">
+  <meta property="og:description" content="Privacy Policy for DOT DRIFT by MS Tech Campus, covering local gameplay storage and Google AdMob advertising.">
+  <meta property="og:url" content="https://mstc-web.github.io/apppolicies/dot-drift/privacy-policy.html">
   <style>
     :root {
       --bg-navy: #0B0F19;
@@ -347,27 +347,27 @@
     <div class="container">
       <article class="policy-card">
         <header class="policy-header">
-          <span class="app-badge">DOT DRIFT &middot; Offline Arcade</span>
+          <span class="app-badge">DOT DRIFT &middot; Arcade</span>
           <h1>Privacy Policy</h1>
           <p class="meta-grid">
             <span><strong>Package ID:</strong> <code>com.mahasagar.games.dot_drift</code></span>
             <span><strong>Developer:</strong> MS Tech Campus</span>
-            <span><strong>Effective Date:</strong> December 3, 2026</span>
+            <span><strong>Effective Date:</strong> December 11, 2026</span>
           </p>
         </header>
 
         <div class="summary-strip" aria-label="Privacy highlights">
           <div class="summary-item">
-            <strong>100% Offline</strong>
-            Zero network requests &amp; no <code>INTERNET</code> permission
+            <strong>Local Gameplay</strong>
+            Scores, stats &amp; settings stored on-device via <code>SharedPreferences</code>
           </div>
           <div class="summary-item">
-            <strong>No Data Collected</strong>
-            No accounts, analytics, crash logs, or device IDs
+            <strong>No User Accounts</strong>
+            No login, registration, or MS Tech Campus backend servers
           </div>
           <div class="summary-item">
-            <strong>No Ads or IAP</strong>
-            No ad networks, tracking SDKs, or in-app purchases
+            <strong>Google AdMob Ads</strong>
+            AdMob may process Advertising ID &amp; device data to serve ads
           </div>
         </div>
 
@@ -378,7 +378,7 @@
             <li><a href="#information-collection">2. Information Collection &amp; Use</a></li>
             <li><a href="#local-storage">3. Local Data Storage</a></li>
             <li><a href="#permissions">4. Permissions</a></li>
-            <li><a href="#third-party-services">5. Third-Party Services</a></li>
+            <li><a href="#third-party-services">5. Advertising &amp; Third-Party Services (Google AdMob)</a></li>
             <li><a href="#childrens-privacy">6. Children's Privacy</a></li>
             <li><a href="#changes">7. Changes to This Policy</a></li>
             <li><a href="#contact">8. Contact Us</a></li>
@@ -389,20 +389,24 @@
           <h2>1. Overview</h2>
           <p>
             <strong>DOT DRIFT</strong> (<code>com.mahasagar.games.dot_drift</code>) is developed and published by
-            <strong>MS Tech Campus</strong>. DOT DRIFT is a 100% offline single-player Android arcade game.
-            The game does not request the Android <code>INTERNET</code> permission and makes zero network requests.
+            <strong>MS Tech Campus</strong>. DOT DRIFT is a single-player Android arcade game whose core gameplay
+            runs locally on your device without requiring an account. The game integrates <strong>Google AdMob</strong>
+            to display advertisements.
           </p>
         </section>
 
         <section id="information-collection">
           <h2>2. Information Collection &amp; Use</h2>
           <p>
-            DOT DRIFT does <strong>not</strong> collect, store on servers, sell, or share any personal data,
-            analytics, crash reports, device IDs, or location data.
+            MS Tech Campus does <strong>not</strong> require user registration, login accounts, or personal profile
+            submissions, and we do not operate our own backend servers to collect or store your gameplay data.
           </p>
           <p>
-            The game does <strong>not</strong> include user accounts, login systems, advertisements, third-party
-            tracking SDKs, or in-app purchases.
+            However, because DOT DRIFT integrates <strong>Google AdMob</strong>, Google's advertising SDK may
+            automatically collect and process certain device and ad-related information (such as your device's
+            Advertising ID, IP address, device model, operating system version, language, ad impressions/clicks,
+            and diagnostic/fraud-prevention signals) to deliver, personalize or limit frequency of, and measure
+            advertisements.
           </p>
         </section>
 
@@ -426,31 +430,51 @@
 
         <section id="permissions">
           <h2>4. Permissions</h2>
+          <p>DOT DRIFT uses the following Android permissions:</p>
+          <ul>
+            <li>
+              <strong><code>android.permission.VIBRATE</code>:</strong> Used solely to provide optional haptic
+              feedback during gameplay (toggleable in the game's Settings).
+            </li>
+            <li>
+              <strong><code>android.permission.INTERNET</code> &amp; <code>android.permission.ACCESS_NETWORK_STATE</code>:</strong>
+              Used by the integrated Google AdMob SDK to check network connectivity and load advertisements.
+            </li>
+            <li>
+              <strong><code>com.google.android.gms.permission.AD_ID</code>:</strong> Used by Google AdMob on
+              Android 13+ devices to access the Advertising ID for ad serving, measurement, and fraud prevention,
+              subject to your device settings.
+            </li>
+          </ul>
           <p>
-            DOT DRIFT requests only the Android <code>VIBRATE</code> permission
-            (<code>android.permission.VIBRATE</code>), which is used solely to provide optional haptic feedback
-            during gameplay. Haptic feedback can be toggled on or off at any time in the game's Settings.
-          </p>
-          <p>
-            The app does not request <code>INTERNET</code>, location, camera, microphone, contacts, or storage
-            permissions.
+            The app does not request location, camera, microphone, contacts, or external storage permissions.
           </p>
         </section>
 
         <section id="third-party-services">
-          <h2>5. Third-Party Services</h2>
+          <h2>5. Advertising &amp; Third-Party Services (Google AdMob)</h2>
           <p>
-            DOT DRIFT does not integrate any third-party advertising networks, analytics platforms, cloud backends,
-            or social/gaming SDKs. If you install the game through Google Play, Google Play itself may process
-            standard store-level metrics under Google's own Privacy Policy.
+            DOT DRIFT uses <strong>Google AdMob</strong> (provided by Google LLC) to display advertisements.
+            AdMob may use device identifiers (such as the Android Advertising ID), IP address, cookies or similar
+            technologies, and ad interaction data to serve personalized or non-personalized ads, cap ad frequency,
+            measure ad performance, and detect invalid traffic.
+          </p>
+          <p>
+            You can opt out of personalized advertising or reset/delete your Advertising ID at any time in your
+            Android device settings (<em>Settings &rarr; Google &rarr; Ads</em>). Data processed by Google AdMob
+            and Google Play Services is governed by
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
           </p>
         </section>
 
         <section id="childrens-privacy">
           <h2>6. Children's Privacy</h2>
           <p>
-            Because DOT DRIFT operates entirely offline and does not collect any personal information, analytics,
-            or identifiers, it does not knowingly collect personal data from children or any other users.
+            MS Tech Campus does not knowingly collect personal information from children, as DOT DRIFT does not
+            include user accounts or registration. Where applicable, Google AdMob ad serving and consent settings
+            are configured in accordance with Google Play policies and applicable laws. If you believe a child has
+            provided personal information through an ad interaction or support request, please contact us so we
+            can assist.
           </p>
         </section>
 
@@ -473,7 +497,9 @@
           </div>
         </section>
 
-        <nav class="related-links" aria-label="Related links">
+        <nav class="related-links" aria-label="Related DOT DRIFT documents">
+          <a href="deletion.html">Data Deletion Information</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
           <a href="../index.html">Back to MS Tech Campus Legal Portal</a>
         </nav>
       </article>

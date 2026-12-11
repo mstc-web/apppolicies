@@ -17,9 +17,9 @@
     brandName: "MS Tech Campus",
     developerName: "MS Tech Campus",
     contactEmail: "mstechcampus@gmail.com",
-    domain: "https://yourdomain.com",
-    effectiveDate: "[EFFECTIVE_DATE_PLACEHOLDER]",
-    lastUpdatedDate: "[LAST_UPDATED_DATE_PLACEHOLDER]"
+    domain: "https://mstc-web.github.io/apppolicies",
+    effectiveDate: "December 11, 2026",
+    lastUpdatedDate: "December 11, 2026"
   };
 
   /**

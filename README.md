@@ -28,24 +28,15 @@ A lightweight, static HTML5/CSS3/JavaScript website serving as the centralized l
     └── terms.html
 ```
 
-## Placeholders to Replace Before Publication
+## Production Configuration
 
-Before deploying to production or submitting URLs to Google Play / Apple App Store, replace the following placeholders:
+All production values are currently configured for **MS Tech Campus**:
 
-1. **Official Contact Email**:
-   - Configured as `mstechcampus@gmail.com` in `assets/js/main.js` (`SITE_CONFIG.contactEmail`) and directly in all HTML pages.
-2. **Domain & Canonical URLs**:
-   - Replace `https://yourdomain.com` in:
-     - `<link rel="canonical">` and `<meta property="og:url">` across all HTML files
-     - `robots.txt`
-     - `sitemap.xml`
-     - `SITE_CONFIG.domain` in `assets/js/main.js`
-3. **Effective Date & Last Updated Date**:
-   - Update `SITE_CONFIG.effectiveDate` and `SITE_CONFIG.lastUpdatedDate` in `assets/js/main.js`, as well as the static fallback spans (`[EFFECTIVE_DATE_PLACEHOLDER]`, `[LAST_UPDATED_DATE_PLACEHOLDER]`) in each legal HTML file.
-4. **TuitionBook Deletion SLA**:
-   - In `tuitionbook/deletion.html`, replace `[DELETION_PROCESSING_TIME_PLACEHOLDER — e.g., within X business days after verification]` with your confirmed operational timeframe.
-5. **Pre-Publication Notice Banners**:
-   - Once all placeholders and legal reviews are complete, remove the `<div class="notice-box" role="note">...</div>` banner from each legal page.
+- **Official Contact Email:** `mstechcampus@gmail.com`
+- **Production Domain:** `https://mstc-web.github.io/apppolicies`
+- **TuitionBook Effective & Last Updated Date:** `December 11, 2026`
+- **TuitionBook Deletion Processing SLA:** `within 7 business days after verification`
+- **Dot Drift Effective Date:** `December 3, 2026` (`deletion.html` & `terms.html`: `December 11, 2026`)
 
 ## Technical Details Verified from Source & Pending Review
 
@@ -53,7 +44,7 @@ Before deploying to production or submitting URLs to Google Play / Apple App Sto
 - **Verified in code & dependencies (`pubspec.yaml`, `tuition_repository_firebase.dart`):**
   - Flutter app using `firebase_core`, `firebase_auth`, `google_sign_in`, `cloud_firestore`, `flutter_riverpod`, `shared_preferences`, `pdf`, `printing`, `share_plus`, `url_launcher`.
   - Firestore collections: `teachers`, `students`, `batches`, `student_notes`, `fee_records`, `fee_transactions`, `attendance`.
-  - No AdMob, Firebase Analytics, or Crashlytics packages are present in `pubspec.yaml`.
+  - Google AdMob (`google_mobile_ads`) is integrated for advertising (disclosed in `tuitionbook/privacy-policy.html`).
   - No automated in-app account deletion feature exists in `tuition_repository_firebase.dart` (only `signOut`, `deleteStudent` with soft-delete option, `deleteBatch`, and `deleteNote`).
 - **Needs confirmation before publication:**
   - Confirm manual verification/deletion SLA for requests sent to `mstechcampus@gmail.com`.
@@ -63,8 +54,7 @@ Before deploying to production or submitting URLs to Google Play / Apple App Sto
 ### Dot Drift (`../games/dot_drift`)
 - **Verified in code & dependencies (`pubspec.yaml`, `AndroidManifest.xml`, `storage_service.dart`):**
   - Offline Flutter game using `flame`, `shared_preferences`, and `audioplayers`.
-  - No Firebase, AdMob, Google Play Games Services, or `http` networking dependencies in `pubspec.yaml`.
-  - `AndroidManifest.xml` declares only `android.permission.VIBRATE` (no `INTERNET` permission).
+  - Google AdMob (`google_mobile_ads`) is integrated for advertising (disclosed in `dot-drift/privacy-policy.html`, along with `INTERNET`, `ACCESS_NETWORK_STATE`, and `AD_ID` permissions).
   - `StorageService` stores scores, lifetime stats, daily challenge streaks, shard counts, achievements, mission/tutorial state, and audio/haptics/theme/control preferences locally via `SharedPreferences`.
 - **Needs confirmation before publication:**
   - Effective/last-updated dates and canonical domain.
@@ -78,10 +68,10 @@ Open `assets/js/main.js` and edit the `SITE_CONFIG` object at the top of the fil
 var SITE_CONFIG = {
   brandName: "MS Tech Campus",
   developerName: "MS Tech Campus",
-  contactEmail: "privacy@yourdomain.com",
-  domain: "https://yourdomain.com",
-  effectiveDate: "December 3, 2026",
-  lastUpdatedDate: "December 3, 2026"
+  contactEmail: "mstechcampus@gmail.com",
+  domain: "https://mstc-web.github.io/apppolicies",
+  effectiveDate: "December 11, 2026",
+  lastUpdatedDate: "December 11, 2026"
 };
 ```
 
