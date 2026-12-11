@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — DOT DRIFT | MS Tech Campus</title>
+  <meta name="description" content="Privacy Policy for DOT DRIFT (com.mahasagar.games.dot_drift), an offline Android arcade game by MS Tech Campus.">
+  <link rel="canonical" href="https://yourdomain.com/dot-drift/privacy-policy.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Privacy Policy — DOT DRIFT | MS Tech Campus">
+  <meta property="og:description" content="DOT DRIFT is a 100% offline single-player Android arcade game by MS Tech Campus. Zero network requests, no ads, and no personal data collection.">
+  <meta property="og:url" content="https://yourdomain.com/dot-drift/privacy-policy.html">
+  <style>
+    :root {
+      --bg-navy: #0B0F19;
+      --bg-card: #111827;
+      --bg-elevated: #161F33;
+      --cyan: #00E5FF;
+      --cyan-dim: rgba(0, 229, 255, 0.12);
+      --cyan-border: rgba(0, 229, 255, 0.28);
+      --text-primary: #F1F5F9;
+      --text-body: #CBD5E1;
+      --text-muted: #94A3B8;
+      --border: #1E293B;
+      --radius: 12px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      line-height: 1.7;
+      color: var(--text-body);
+      background-color: var(--bg-navy);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.875em;
+      color: var(--cyan);
+      background-color: var(--cyan-dim);
+      padding: 0.12rem 0.4rem;
+      border-radius: 5px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .site-header {
+      border-bottom: 1px solid var(--border);
+      background-color: rgba(11, 15, 25, 0.92);
+      padding: 1rem 0;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-primary);
+      letter-spacing: 0.02em;
+    }
+
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: var(--cyan);
+      box-shadow: 0 0 10px var(--cyan);
+      display: inline-block;
+    }
+
+    .breadcrumb {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      align-items: center;
+    }
+
+    .breadcrumb a {
+      color: var(--text-muted);
+    }
+
+    .breadcrumb a:hover {
+      color: var(--cyan);
+    }
+
+    main {
+      flex: 1;
+      padding: 2.25rem 0 3.5rem;
+    }
+
+    .policy-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem 1.5rem;
+    }
+
+    @media (min-width: 640px) {
+      .policy-card {
+        padding: 2.75rem;
+      }
+    }
+
+    .policy-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .app-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      background-color: var(--cyan-dim);
+      border: 1px solid var(--cyan-border);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 1.9rem;
+      line-height: 1.2;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .meta-grid strong {
+      color: var(--text-primary);
+    }
+
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.75rem;
+      margin: 0 0 2rem;
+    }
+
+    .summary-item {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.85rem;
+    }
+
+    .summary-item strong {
+      display: block;
+      color: var(--cyan);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.15rem;
+    }
+
+    .toc {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .toc-title {
+      margin: 0 0 0.5rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 1.2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.3rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+      scroll-margin-top: 1.25rem;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.2rem;
+      color: var(--text-primary);
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      margin: 0 0 0.85rem;
+    }
+
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-box {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--cyan-border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    .related-links {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      font-size: 0.875rem;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 0;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111827;
+      }
+      .policy-card {
+        border: none;
+        background: #ffffff;
+        padding: 0;
+      }
+      .toc,
+      .related-links,
+      .breadcrumb {
+        display: none;
+      }
+      h1, h2, .meta-grid strong {
+        color: #000000;
+      }
+      a {
+        color: #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MS Tech Campus &middot; DOT DRIFT</span>
+      </a>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Legal Portal</a>
+        <span aria-hidden="true">/</span>
+        <span>DOT DRIFT</span>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" style="color: var(--text-primary);">Privacy Policy</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <article class="policy-card">
+        <header class="policy-header">
+          <span class="app-badge">DOT DRIFT &middot; Offline Arcade</span>
+          <h1>Privacy Policy</h1>
+          <p class="meta-grid">
+            <span><strong>Package ID:</strong> <code>com.mahasagar.games.dot_drift</code></span>
+            <span><strong>Developer:</strong> MS Tech Campus</span>
+            <span><strong>Effective Date:</strong> December 3, 2026</span>
+          </p>
+        </header>
+
+        <div class="summary-strip" aria-label="Privacy highlights">
+          <div class="summary-item">
+            <strong>100% Offline</strong>
+            Zero network requests &amp; no <code>INTERNET</code> permission
+          </div>
+          <div class="summary-item">
+            <strong>No Data Collected</strong>
+            No accounts, analytics, crash logs, or device IDs
+          </div>
+          <div class="summary-item">
+            <strong>No Ads or IAP</strong>
+            No ad networks, tracking SDKs, or in-app purchases
+          </div>
+        </div>
+
+        <nav class="toc" aria-label="Table of Contents">
+          <p class="toc-title">Contents</p>
+          <ol>
+            <li><a href="#overview">1. Overview</a></li>
+            <li><a href="#information-collection">2. Information Collection &amp; Use</a></li>
+            <li><a href="#local-storage">3. Local Data Storage</a></li>
+            <li><a href="#permissions">4. Permissions</a></li>
+            <li><a href="#third-party-services">5. Third-Party Services</a></li>
+            <li><a href="#childrens-privacy">6. Children's Privacy</a></li>
+            <li><a href="#changes">7. Changes to This Policy</a></li>
+            <li><a href="#contact">8. Contact Us</a></li>
+          </ol>
+        </nav>
+
+        <section id="overview">
+          <h2>1. Overview</h2>
+          <p>
+            <strong>DOT DRIFT</strong> (<code>com.mahasagar.games.dot_drift</code>) is developed and published by
+            <strong>MS Tech Campus</strong>. DOT DRIFT is a 100% offline single-player Android arcade game.
+            The game does not request the Android <code>INTERNET</code> permission and makes zero network requests.
+          </p>
+        </section>
+
+        <section id="information-collection">
+          <h2>2. Information Collection &amp; Use</h2>
+          <p>
+            DOT DRIFT does <strong>not</strong> collect, store on servers, sell, or share any personal data,
+            analytics, crash reports, device IDs, or location data.
+          </p>
+          <p>
+            The game does <strong>not</strong> include user accounts, login systems, advertisements, third-party
+            tracking SDKs, or in-app purchases.
+          </p>
+        </section>
+
+        <section id="local-storage">
+          <h2>3. Local Data Storage</h2>
+          <p>
+            All gameplay progress and preferences are stored strictly locally on your device using Android
+            <code>SharedPreferences</code>. This local data never leaves your device through the app and includes:
+          </p>
+          <ul>
+            <li>Best scores and career statistics</li>
+            <li>Unlocked themes and dot trail styles</li>
+            <li>Achievements, missions, and tutorial progress</li>
+            <li>Sound, music, haptic feedback, and control settings</li>
+          </ul>
+          <p>
+            You can reset your statistics at any time inside the game's <strong>Settings</strong> menu, or remove
+            all locally stored data completely by clearing app storage or uninstalling DOT DRIFT from your device.
+          </p>
+        </section>
+
+        <section id="permissions">
+          <h2>4. Permissions</h2>
+          <p>
+            DOT DRIFT requests only the Android <code>VIBRATE</code> permission
+            (<code>android.permission.VIBRATE</code>), which is used solely to provide optional haptic feedback
+            during gameplay. Haptic feedback can be toggled on or off at any time in the game's Settings.
+          </p>
+          <p>
+            The app does not request <code>INTERNET</code>, location, camera, microphone, contacts, or storage
+            permissions.
+          </p>
+        </section>
+
+        <section id="third-party-services">
+          <h2>5. Third-Party Services</h2>
+          <p>
+            DOT DRIFT does not integrate any third-party advertising networks, analytics platforms, cloud backends,
+            or social/gaming SDKs. If you install the game through Google Play, Google Play itself may process
+            standard store-level metrics under Google's own Privacy Policy.
+          </p>
+        </section>
+
+        <section id="childrens-privacy">
+          <h2>6. Children's Privacy</h2>
+          <p>
+            Because DOT DRIFT operates entirely offline and does not collect any personal information, analytics,
+            or identifiers, it does not knowingly collect personal data from children or any other users.
+          </p>
+        </section>
+
+        <section id="changes">
+          <h2>7. Changes to This Policy</h2>
+          <p>
+            If future updates to DOT DRIFT change how data or permissions are handled, we will update this Privacy
+            Policy and revise the Effective Date above before releasing those changes.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2>8. Contact Us</h2>
+          <p>
+            If you have any questions about this Privacy Policy or DOT DRIFT, please contact MS Tech Campus:
+          </p>
+          <div class="contact-box">
+            <strong>Developer:</strong> MS Tech Campus<br>
+            <strong>Email:</strong> <a href="mailto:mstechcampus@gmail.com">mstechcampus@gmail.com</a>
+          </div>
+        </section>
+
+        <nav class="related-links" aria-label="Related links">
+          <a href="../index.html">Back to MS Tech Campus Legal Portal</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 MS Tech Campus. All rights reserved.</span>
+      <span>Contact: <a href="mailto:mstechcampus@gmail.com">mstechcampus@gmail.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>

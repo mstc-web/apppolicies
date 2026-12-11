@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Deletion — TuitionBook | MS Tech Campus</title>
+  <meta name="description" content="Instructions for requesting account and data deletion for TuitionBook by MS Tech Campus.">
+  <link rel="canonical" href="https://yourdomain.com/tuitionbook/deletion.html">
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Data Deletion — TuitionBook | MS Tech Campus">
+  <meta property="og:description" content="Learn what happens when you request account deletion in TuitionBook and how to submit a deletion request.">
+  <meta property="og:url" content="https://yourdomain.com/tuitionbook/deletion.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo" src="../assets/images/logo.png" alt="MS Tech Campus logo" width="28" height="28">
+        <span class="brand-text">
+          <span class="brand-name" data-config="brandName">MS Tech Campus</span>
+          <span class="brand-label">Legal &amp; Privacy</span>
+        </span>
+      </a>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Legal Portal</a></li>
+          <li><span>TuitionBook</span></li>
+          <li><span aria-current="page">Data Deletion</span></li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container doc-shell">
+      <aside class="doc-toc" aria-label="Table of Contents">
+        <h2 class="doc-toc-title">Table of Contents</h2>
+        <ol>
+          <li><a href="#overview">1. Overview</a></li>
+          <li><a href="#what-deletion-means">2. What Account Deletion Means</a></li>
+          <li><a href="#what-happens-to-data">3. What Happens to Your Data</a></li>
+          <li><a href="#how-to-request-deletion">4. How to Request Account Deletion</a></li>
+          <li><a href="#data-retained">5. Data Retained for Legal or Security Purposes</a></li>
+          <li><a href="#processing-time">6. Processing Time</a></li>
+          <li><a href="#contact-information">7. Contact Information</a></li>
+        </ol>
+      </aside>
+
+      <article class="doc-article">
+        <header class="doc-header">
+          <span class="doc-app-badge">TuitionBook</span>
+          <h1>Data Deletion Instructions</h1>
+          <p class="doc-meta">
+            <span><strong>Application:</strong> TuitionBook</span>
+            <span><strong>Developer:</strong> <span data-config="developerName">MS Tech Campus</span></span>
+            <span><strong>Effective Date:</strong> <span data-config="effectiveDate">[EFFECTIVE_DATE_PLACEHOLDER]</span></span>
+            <span><strong>Last Updated:</strong> <span data-config="lastUpdatedDate">[LAST_UPDATED_DATE_PLACEHOLDER]</span></span>
+          </p>
+        </header>
+
+        <div class="notice-box" role="note">
+          <strong>Configuration Required Before Publication</strong>
+          TuitionBook does not currently include an automated in-app account deletion button. Before publishing,
+          confirm your manual verification workflow, and specify a confirmed processing timeframe.
+        </div>
+
+        <div class="doc-body">
+          <section id="overview" class="doc-section">
+            <h2>1. Overview</h2>
+            <p>
+              This page explains how users of <strong>TuitionBook</strong> can request deletion of their account and
+              associated cloud data stored in Firebase Authentication and Cloud Firestore.
+            </p>
+          </section>
+
+          <section id="what-deletion-means" class="doc-section">
+            <h2>2. What Account Deletion Means</h2>
+            <p>
+              Requesting account deletion means permanently removing your TuitionBook authentication account and the
+              associated tuition management records created under your teacher profile, subject to any limited retention
+              required by law or security operations. Once completed, you will no longer be able to sign in with that
+              account or recover deleted records.
+            </p>
+          </section>
+
+          <section id="what-happens-to-data" class="doc-section">
+            <h2>3. What Happens to Your Data</h2>
+            <p>When a verified account deletion request is processed, the following data associated with your account is affected:</p>
+            <ul>
+              <li>
+                <strong>User Profile &amp; Authentication:</strong>
+                Your Firebase Authentication account (email/password or Google Sign-In link) and your teacher profile
+                record in Cloud Firestore are removed.
+              </li>
+              <li>
+                <strong>Student Records:</strong>
+                Student profiles, batch assignments, attendance records, and teacher notes associated with your account
+                are scheduled for removal from Cloud Firestore. (Note: deleting individual students inside the App may
+                only archive/soft-delete them; a full account deletion request covers permanent removal.)
+              </li>
+              <li>
+                <strong>Fee Records &amp; Transactions:</strong>
+                Tuition fee schedules, payment records, and fee transaction entries stored under your account are removed
+                from Cloud Firestore.
+              </li>
+              <li>
+                <strong>Local Device Data:</strong>
+                Lightweight app preferences stored locally on your device via <code>SharedPreferences</code> can be cleared
+                by uninstalling TuitionBook or clearing the App's storage in your device settings.
+              </li>
+            </ul>
+          </section>
+
+          <section id="how-to-request-deletion" class="doc-section">
+            <h2>4. How to Request Account Deletion</h2>
+            <p>
+              Because TuitionBook does not currently provide an in-app self-service account deletion feature, please submit
+              a deletion request using the contact method below:
+            </p>
+            <ol>
+              <li>
+                Send an email to
+                <a href="mailto:mstechcampus@gmail.com" data-config="contactEmail">mstechcampus@gmail.com</a>
+                from the email address associated with your TuitionBook account (or include the registered email address
+                and sign-in method used).
+              </li>
+              <li>
+                Use the subject line: <strong>"TuitionBook Account Deletion Request"</strong>.
+              </li>
+              <li>
+                Specify whether you are requesting full account deletion (including all student, batch, attendance, and
+                fee records) or deletion of specific records.
+              </li>
+            </ol>
+            <p>
+              We may ask you to confirm ownership of the registered email address before executing permanent deletion to
+              protect your data against unauthorized requests.
+            </p>
+          </section>
+
+          <section id="data-retained" class="doc-section">
+            <h2>5. Data Retained for Legal or Security Purposes</h2>
+            <p>
+              Following an account deletion request, we may retain limited information where necessary for legitimate
+              legal, accounting, security, or fraud-prevention purposes (for example, records of the deletion request
+              itself or platform-level diagnostic logs managed by infrastructure providers), and only for as long as
+              required for those purposes.
+            </p>
+          </section>
+
+          <section id="processing-time" class="doc-section">
+            <h2>6. Processing Time</h2>
+            <p>
+              Expected processing timeframe:
+              <span class="placeholder-token">[DELETION_PROCESSING_TIME_PLACEHOLDER — e.g., within X business days after verification]</span>.
+              <em>(Confirm and replace this placeholder with your actual operational SLA before publishing.)</em>
+            </p>
+          </section>
+
+          <section id="contact-information" class="doc-section">
+            <h2>7. Contact Information</h2>
+            <div class="info-box">
+              <strong>Developer:</strong> <span data-config="developerName">MS Tech Campus</span><br>
+              <strong>Deletion Request Email:</strong> <a href="mailto:mstechcampus@gmail.com" data-config="contactEmail">mstechcampus@gmail.com</a>
+            </div>
+          </section>
+        </div>
+
+        <nav class="doc-related" aria-label="Related TuitionBook documents">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="../index.html">Back to Legal Portal</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin: 0;">
+        &copy; <span data-config="currentYear">2026</span>
+        <span data-config="brandName">MS Tech Campus</span>. All rights reserved.
+      </p>
+      <ul class="footer-links">
+        <li><a href="../index.html">Legal Portal</a></li>
+        <li><span>Privacy &amp; Legal</span></li>
+        <li>Contact Us: <a href="mailto:mstechcampus@gmail.com" data-config="contactEmail">mstechcampus@gmail.com</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
+
